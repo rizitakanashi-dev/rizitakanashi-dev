@@ -6,7 +6,7 @@
   "languages": [
     [
       "Python",
-      1234980
+      1241467
     ],
     [
       "JavaScript",
@@ -117,9 +117,13 @@
       {
         "c": 0,
         "day": 30,
+        "today": false
+      },
+      {
+        "c": 0,
+        "day": 1,
         "today": true
       },
-      null,
       null,
       null,
       null,
