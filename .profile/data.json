@@ -2,7 +2,7 @@
   "stars": 0,
   "contributions": 408,
   "repos": 15,
-  "followers": 22,
+  "followers": 23,
   "languages": [
     [
       "Python",
@@ -122,9 +122,13 @@
       {
         "c": 0,
         "day": 1,
+        "today": false
+      },
+      {
+        "c": 0,
+        "day": 2,
         "today": true
       },
-      null,
       null,
       null,
       null
