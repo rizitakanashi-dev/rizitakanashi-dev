@@ -1,12 +1,12 @@
 {
   "stars": 0,
-  "contributions": 422,
-  "repos": 17,
+  "contributions": 425,
+  "repos": 18,
   "followers": 28,
   "languages": [
     [
       "Python",
-      1248573
+      1263780
     ],
     [
       "JavaScript",
@@ -15,6 +15,10 @@
     [
       "TypeScript",
       663001
+    ],
+    [
+      "Go",
+      182291
     ],
     [
       "C#",
@@ -27,10 +31,6 @@
     [
       "CSS",
       42405
-    ],
-    [
-      "HTML",
-      41850
     ]
   ],
   "days": [
@@ -127,15 +127,19 @@
       {
         "c": 0,
         "day": 9,
+        "today": false
+      },
+      {
+        "c": 3,
+        "day": 10,
         "today": true
       },
-      null,
       null,
       null
     ]
   ],
   "streak": {
-    "current": 3,
+    "current": 1,
     "longest": 8
   },
   "pins": [
@@ -150,6 +154,15 @@
     }
   ],
   "all": [
+    {
+      "name": "spotiCLI",
+      "url": "https://github.com/rizitakanashi-dev/spotiCLI",
+      "text": "",
+      "fork": false,
+      "stars": 0,
+      "language": "Go",
+      "topics": []
+    },
     {
       "name": "AI-Workload-Manager",
       "url": "https://github.com/rizitakanashi-dev/AI-Workload-Manager",
