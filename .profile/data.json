@@ -1,6 +1,6 @@
 {
   "stars": 0,
-  "contributions": 427,
+  "contributions": 428,
   "repos": 18,
   "followers": 28,
   "languages": [
@@ -10,7 +10,7 @@
     ],
     [
       "JavaScript",
-      1145015
+      1142390
     ],
     [
       "TypeScript",
@@ -29,8 +29,8 @@
       79294
     ],
     [
-      "CSS",
-      42405
+      "HTML",
+      64166
     ]
   ],
   "days": [
@@ -135,7 +135,7 @@
         "today": false
       },
       {
-        "c": 0,
+        "c": 1,
         "day": 11,
         "today": true
       },
@@ -143,7 +143,7 @@
     ]
   ],
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 8
   },
   "pins": [
@@ -182,7 +182,7 @@
       "text": "my porto gweh",
       "fork": false,
       "stars": 0,
-      "language": "JavaScript",
+      "language": "HTML",
       "topics": []
     },
     {
