@@ -117,9 +117,13 @@
       {
         "c": 0,
         "day": 14,
+        "today": false
+      },
+      {
+        "c": 0,
+        "day": 15,
         "today": true
       },
-      null,
       null,
       null,
       null,
@@ -127,7 +131,7 @@
     ]
   ],
   "streak": {
-    "current": 4,
+    "current": 0,
     "longest": 8
   },
   "pins": [
