@@ -112,9 +112,13 @@
       {
         "c": 0,
         "day": 20,
+        "today": false
+      },
+      {
+        "c": 0,
+        "day": 21,
         "today": true
       },
-      null,
       null,
       null,
       null,
